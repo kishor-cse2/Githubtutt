@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Properties Complete Project</title>
+
+    <style>
+        /* GENERAL CSS */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #eef2f7;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(120deg, #141e46, #2878b5);
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin: 0 0 10px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        /* MAIN SECTION */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .box {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+        }
+
+        h2 {
+            color: #174c85;
+            border-left: 6px solid #2878b5;
+            padding-left: 12px;
+        }
+
+        h3 {
+            color: #e07824;
+        }
+
+        .description {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        /* 1. TEXT PROPERTIES */
+        .text-demo {
+            color: #e63946;
+            font-size: 28px;
+            font-family: Georgia, serif;
+            text-align: center;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        /* 2. BACKGROUND PROPERTIES */
+        .background-demo {
+            background-color: lightblue;
+            background-image: linear-gradient(
+                120deg, #36d1dc, #5b86e5
+            );
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+            padding: 40px;
+            text-align: center;
+            font-size: 22px;
+            border-radius: 12px;
+        }
+
+        /* 3. BORDER PROPERTIES */
+        .border-demo {
+            border-style: dashed;
+            border-width: 5px;
+            border-color: #ff8c00;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            color: #b45309;
+            font-size: 22px;
+        }
+
+        /* 4. MARGIN & PADDING */
+        .spacing-demo {
+            background-color: #d9c5ff;
+            margin: 25px;
+            padding: 30px;
+            border: 3px solid #7040a8;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        /* 5. HEIGHT & WIDTH */
+        .size-demo {
+            background-color: #ffb6c1;
+            width: 280px;
+            height: 120px;
+            margin: 20px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 12px;
+            font-weight: bold;
+        }
+
+        /* 6. BOX MODEL */
+        .outer {
+            background-color: #ffc857;
+            padding: 25px;
+            margin: 20px auto;
+            width: 310px;
+            border: 5px solid #e07824;
+            text-align: center;
+        }
+
+        .inner {
+            background-color: #63c7a5;
+            padding: 25px;
+            border: 3px solid #167447;
+            font-weight: bold;
+        }
+
+        /* CODE EXAMPLE */
+        pre {
+            background-color: #182438;
+            color: #8df5c0;
+            padding: 18px;
+            border-radius: 10px;
+            overflow-x: auto;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #141e46;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            border-radius: 12px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            header h1 {
+                font-size: 26px;
+            }
+
+            .box {
+                padding: 15px;
+            }
+
+            .size-demo {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <h1>CSS PROPERTIES</h1>
+        <p>Learn CSS Properties With Practical Examples</p>
+        <p>HTML & CSS Complete Project</p>
+    </header>
+
+    <!-- 1 TEXT PROPERTIES -->
+    <div class="box">
+
+        <h2>1. TEXT PROPERTIES</h2>
+
+        <p class="description">
+            Text Properties are used to change the appearance,
+            size, color, font and alignment of text.
+        </p>
+
+        <h3>Available Properties:</h3>
+
+        <ul>
+            <li>color - Changes text color.</li>
+            <li>font-size - Changes text size.</li>
+            <li>font-family - Changes font style.</li>
+            <li>text-align - Aligns the text.</li>
+            <li>text-decoration - Adds underline or overline.</li>
+        </ul>
+
+        <h3>Output:</h3>
+
+        <p class="text-demo">
+            Welcome To CSS Properties
+        </p>
+
+        <h3>CSS Code:</h3>
+
+<pre>
+.text-demo {
+    color: red;
+    font-size: 28px;
+    font-family: Georgia;
+    text-align: center;
+    text-decoration: underline;
+}
+</pre>
+
+    </div>
+
+    <!-- 2 BACKGROUND PROPERTIES -->
+    <div class="box">
+
+        <h2>2. BACKGROUND PROPERTIES</h2>
+
+        <p class="description">
+            Background Properties are used to set colors,
+            images and positions behind HTML elements.
+        </p>
+
+        <h3>Available Properties:</h3>
+
+        <ul>
+            <li>background-color - Sets background color.</li>
+            <li>background-image - Adds background image.</li>
+            <li>background-position - Sets image position.</li>
+            <li>background-repeat - Controls image repeating.</li>
+        </ul>
+
+        <h3>Output:</h3>
+
+        <div class="background-demo">
+            BEAUTIFUL BACKGROUND
+        </div>
+
+        <h3>CSS Code:</h3>
+
+<pre>
+.background-demo {
+    background-color: lightblue;
+    background-image: linear-gradient(
+        120deg, #36d1dc, #5b86e5
+    );
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px;
+    color: white;
+}
+</pre>
+
+    </div>
+
+    <!-- 3 BORDER PROPERTIES -->
+    <div class="box">
+
+        <h2>3. BORDER PROPERTIES</h2>
+
+        <p class="description">
+            Border Properties are used to create boundaries
+            around HTML elements.
+        </p>
+
+        <h3>Available Properties:</h3>
+
+        <ul>
+            <li>border-style - Sets border style.</li>
+            <li>border-width - Sets border thickness.</li>
+            <li>border-color - Changes border color.</li>
+            <li>border-radius - Makes rounded corners.</li>
+        </ul>
+
+        <h3>Output:</h3>
+
+        <div class="border-demo">
+            CSS BORDER EXAMPLE
+        </div>
+
+        <h3>CSS Code:</h3>
+
+<pre>
+.border-demo {
+    border-style: dashed;
+    border-width: 5px;
+    border-color: orange;
+    border-radius: 20px;
+    padding: 25px;
+}
+</pre>
+
+    </div>
+
+    <!-- 4 MARGIN AND PADDING -->
+    <div class="box">
+
+        <h2>4. MARGIN & PADDING</h2>
+
+        <p class="description">
+            Margin creates space outside an element,
+            while Padding creates space inside an element.
+        </p>
+
+        <h3>Properties:</h3>
+
+        <ul>
+            <li>margin - Space outside the border.</li>
+            <li>padding - Space between content and border.</li>
+        </ul>
+
+        <h3>Output:</h3>
+
+        <div class="spacing-demo">
+            MARGIN AND PADDING EXAMPLE
+        </div>
+
+        <h3>CSS Code:</h3>
+
+<pre>
+.spacing-demo {
+    background-color: violet;
+    margin: 25px;
+    padding: 30px;
+    border: 3px solid purple;
+}
+</pre>
+
+    </div>
+
+    <!-- 5 HEIGHT AND WIDTH -->
+    <div class="box">
+
+        <h2>5. HEIGHT & WIDTH</h2>
+
+        <p class="description">
+            Height and Width Properties are used to
+            control the size of HTML elements.
+        </p>
+
+        <h3>Properties:</h3>
+
+        <ul>
+            <li>height - Sets the height of an element.</li>
+            <li>width - Sets the width of an element.</li>
+        </ul>
+
+        <h3>Output:</h3>
+
+        <div class="size-demo">
+            HEIGHT: 120px<br>
+            WIDTH: 280px
+        </div>
+
+        <h3>CSS Code:</h3>
+
+<pre>
+.size-demo {
+    height: 120px;
+    width: 280px;
+    background-color: pink;
+    margin: auto;
+}
+</pre>
+
+    </div>
+
+    <!-- 6 CSS BOX MODEL -->
+    <div class="box">
+
+        <h2>6. CSS BOX MODEL</h2>
+
+        <p class="description">
+            The CSS Box Model describes how every HTML
+            element is displayed as a rectangular box.
+        </p>
+
+        <h3>Four Main Parts:</h3>
+
+        <ol>
+            <li>Content - Actual text or image.</li>
+            <li>Padding - Space around the content.</li>
+            <li>Border - Boundary around the padding.</li>
+            <li>Margin - Space outside the border.</li>
+        </ol>
+
+        <h3>Output:</h3>
+
+        <div class="outer">
+            MARGIN AREA
+            <div class="inner">
+                CONTENT + PADDING
+            </div>
+            BORDER AROUND BOX
+        </div>
+
+        <h3>CSS Code:</h3>
+
+<pre>
+.outer {
+    width: 310px;
+    padding: 25px;
+    margin: 20px auto;
+    border: 5px solid orange;
+}
+</pre>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2 style="color:white; border:none;">
+            Mr. KISHOR KUMAR!
+        </h2>
+        <p>Keep Learning | Keep Practicing CSS 02-12-2026, 9:50pm.</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
